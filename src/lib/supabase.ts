@@ -1,6 +1,6 @@
 import { createClient } from '@supabase/supabase-js';
 
-const SUPABASE_URL = 'https://auxuqpnqttqtwcvddope.supabase.co';
-const SUPABASE_ANON_KEY = 'auxuqpnqttqtwcvddope';
+const supabaseUrl = 'https://supabase.co';
+const supabaseAnonKey = 'sb_publishable_Il4Ik9cz3NCrnIB8wQx8Ug_HveYm0Xb';
 
-export const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+export const supabase = createClient(supabaseUrl, supabaseAnonKey);
