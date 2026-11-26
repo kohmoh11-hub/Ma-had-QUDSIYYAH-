@@ -1,0 +1,6 @@
+{
+  "name": "SIAKAD Pesantren Modern",
+  "description": "Sistem Informasi Akademik & Pesantren Modern terintegrasi untuk pengelolaan santri, asrama, keuangan, dan akademik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
